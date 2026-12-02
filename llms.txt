@@ -75,6 +75,7 @@ iPhone Duo: Yes. Grammi fills the whole screen on iPhone Duo, both the outer dis
 - [Kalorientabelle für alltägliche Lebensmittel](https://grammiapp.com/de/kalorien/)
 - [Table des calories des aliments courants](https://grammiapp.com/fr/calories/)
 - [Tabella delle calorie degli alimenti](https://grammiapp.com/it/calorie/)
+- [Tabela de calorias dos alimentos](https://grammiapp.com/pt-br/calorias/)
 
 ## Daily calorie guessing game (free, in the browser)
 - [Daily calorie guess](https://grammiapp.com/game/)
